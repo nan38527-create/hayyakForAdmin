@@ -1,0 +1,11 @@
+<?php
+// Copy this file to api/config.php and set your API key there.
+// WARNING: Do NOT commit your real API key to public git repositories.
+
+// Example:
+// <?php
+// define('OPENAI_API_KEY', 'sk-...your-key-here...');
+
+// You can also set OPENAI_API_KEY as an environment variable and assistant.php will use it.
+
+return true;

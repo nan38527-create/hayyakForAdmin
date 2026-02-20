@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>حياك | خطط يومي</title>
+  <link rel="icon" type="image/jpeg" href="favicon.jpeg">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f5f5f7; --card: #ffffff; --ink: #0f0f10; --muted: #6b7280; --line: #0f0f10; --radius: 14px;
+      --primary: #16243d; --accent: #d4af37;
+    }
+    [data-theme="dark"] {
+      --bg: #121212; --card: #1e1e1e; --ink: #ffffff; --muted: #a0a0a0; --line: #333333;
+    }
+    body { margin: 0; font-family: 'Cairo', sans-serif; background: var(--bg); color: var(--ink); display: flex; flex-direction: column; min-height: 100vh; }
+    .shell { width: 100%; max-width: 480px; margin: 0 auto; padding: 16px; flex: 1; }
+    header.brand { text-align: center; background: var(--primary); color: #ffffff; padding: 20px; position: relative; }
+    .logo-text { font-weight: 700; font-size: 32px; color: var(--accent); }
+    .home-btn { position: absolute; top: 50%; left: 20px; transform: translateY(-50%); color: var(--accent); text-decoration: none; font-weight: 700; }
+    
+    .card { background: var(--card); border: 2px solid var(--line); border-radius: var(--radius); padding: 20px; margin-bottom: 16px; box-shadow: 0 4px 0 var(--line); }
+    .btn { width: 100%; padding: 14px; background: var(--primary); color: var(--accent); border: none; border-radius: 12px; font-weight: 700; cursor: pointer; font-size: 16px; margin-top: 10px; }
+    .btn:active { transform: translateY(2px); }
+    
+    .timeline { position: relative; padding-right: 20px; border-right: 2px solid var(--line); margin-right: 10px; }
+    .timeline-item { margin-bottom: 24px; position: relative; }
+    .timeline-item::before { content: ''; position: absolute; right: -26px; top: 0; width: 10px; height: 10px; background: var(--accent); border-radius: 50%; border: 2px solid var(--line); }
+    .time-label { font-size: 12px; color: var(--muted); font-weight: 700; margin-bottom: 4px; }
+    .activity-card { background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 12px; }
+    .activity-title { font-weight: 700; font-size: 16px; margin-bottom: 4px; }
+    .activity-desc { font-size: 13px; color: var(--muted); }
+    
+    .loading { text-align: center; padding: 40px; display: none; }
+    .spinner { font-size: 40px; animation: spin 1s infinite linear; display: inline-block; }
+    @keyframes spin { 100% { transform: rotate(360deg); } }
+    
+    .form-input {
+      width: 100%;
+      padding: 12px;
+      border: 2px solid var(--line);
+      border-radius: 10px;
+      font-family: inherit;
+      margin-bottom: 12px;
+      background: var(--bg);
+      color: var(--ink);
+    }
+  </style>
+  <style>
+    .error-toast {
+      position: fixed;
+      top: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(-20px);
+      background: #ef4444;
+      color: #ffffff;
+      padding: 12px 24px;
+      border-radius: 999px;
+      font-weight: 600;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.3s ease;
+      z-index: 100;
+    }
+    .error-toast.show {
+      transform: translateX(-50%) translateY(0);
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+  <header class="brand">
+    <a href="home.html" class="home-btn" aria-label="الرئيسية" data-ar="رجوع" data-en="Back">رجوع</a>
+    <div class="logo-text">حــــــيــــاك</div>
+    <div class="logo-sub">HAYYAK</div>
+  </header>
+
+  <div id="error-toast" class="error-toast"></div>
+
+  <main class="shell">
+    <div class="card">
+      <h2 style="margin-top:0">✨ اصنع يومك المثالي</h2>
+      <p style="color:var(--muted); font-size:14px;">بناءً على تفضيلاتك في الملف الشخصي، سنقوم بإنشاء خطة متكاملة لك.</p>
+      <button class="btn" onclick="generatePlan()">🎲 إنشاء خطة جديدة</button>
+      <button class="btn" onclick="showManualPlanForm()" style="background:var(--card); color:var(--ink); border:2px solid var(--line); margin-top:10px;">📝 إنشاء خطة يدوية</button>
+    </div>
+
+    <div id="manual-plan-form" class="card" style="display:none;">
+      <h3 style="margin-top:0; margin-bottom:15px;" data-ar="تخصيص خطتي" data-en="Customize My Plan">تخصيص خطتي</h3>
+      
+      <label class="time-label" data-ar="الصباح" data-en="Morning">الصباح</label>
+      <input type="text" id="manual-morning" class="form-input" placeholder="...">
+      
+      <label class="time-label" data-ar="الغداء" data-en="Lunch">الغداء</label>
+      <input type="text" id="manual-lunch" class="form-input" placeholder="...">
+      
+      <label class="time-label" data-ar="بعد الظهر" data-en="Afternoon">بعد الظهر</label>
+      <input type="text" id="manual-afternoon" class="form-input" placeholder="...">
+      
+      <label class="time-label" data-ar="المساء" data-en="Evening">المساء</label>
+      <input type="text" id="manual-evening" class="form-input" placeholder="...">
+      
+      <label class="time-label" data-ar="العشاء" data-en="Dinner">العشاء</label>
+      <input type="text" id="manual-dinner" class="form-input" placeholder="...">
+      
+      <button class="btn" onclick="saveManualPlan()" data-ar="حفظ الخطة" data-en="Save Plan">حفظ الخطة</button>
+      <button class="btn" onclick="cancelManualPlan()" style="background:transparent; border:none; color:var(--muted); margin-top:5px;" data-ar="إلغاء" data-en="Cancel">إلغاء</button>
+    </div>
+
+    <div id="loading" class="loading">
+      <div class="spinner">⏳</div>
+      <p>جاري تحضير أفضل خطة لك...</p>
+    </div>
+
+    <div id="plan-result" style="display:none;">
+      <div class="timeline" id="timeline-container">
+        <!-- Plan items will go here -->
+      </div>
+    </div>
+  </main>
+
+  <script>
+    // ==================== DATA SOURCES ====================
+    
+    // 1. Restaurant Data (Copied from restrunt.html)
+    const restaurantDB = {
+      dubai: [
+        {name:'Tresind Studio', nameAr:'تريسند ستوديو', rating:4.9, desc:'مأكولات هندية مبتكرة راقية', descAr:'Innovative Indian cuisine', allergens:['فول سوداني', 'سمسم', 'الخردل', 'القمح', 'منتجات ألبان', 'بيض'], type: 'fine_dining'},  
+        {name:'FZN by Björn Frantzén', nameAr:'اف زد ان بيورن فرانتزن', rating:4.9, desc:'إبداع نوردِك + ياباني في أتلانتس', descAr:'Nordic + Japanese fusion at Atlantis', allergens:['سمك', 'جمبري', 'فول سوداني', 'القمح', 'منتجات ألبان', 'بيض'], type: 'fine_dining'},  
+        {name:'Row on 45', nameAr:'رو أون 45', rating:4.8, desc:'مطعم ميشلان ستار في Grosvenor House', descAr:'Michelin star restaurant in Grosvenor House', allergens:['سمك', 'جمبري', 'منتجات ألبان', 'بيض', 'القمح'], type: 'fine_dining'},  
+        {name:'Manāo', nameAr:'ماناو', rating:4.7, desc:'مأكولات تايلاندية عصرية', descAr:'Modern Thai cuisine', allergens:['فول سوداني', 'سمك', 'جمبري', 'القمح', 'منتجات ألبان'], type: 'casual'},  
+        {name:'Il Ristorante – Niko Romito', nameAr:'إل ريستورانتي - نيكو روميتو', rating:4.8, desc:'إيطالي راقي في منتجع بولغاري', descAr:'Fine Italian cuisine at Bulgari Resort', allergens:['القمح', 'منتجات ألبان', 'بيض'], type: 'fine_dining'},
+        {name:'Dubai Mall Food Court', nameAr:'ردهة طعام دبي مول', rating:4.5, desc:'وجبات سريعة ومتنوعة', descAr:'Fast food and variety', allergens:['القمح', 'منتجات ألبان'], type: 'fast_food'},
+        {name:'Comptoir 102', nameAr:'كومبتوار 102', rating:4.6, desc:'مقهى صحي وعضوي', descAr:'Healthy organic cafe', allergens:[], type: 'healthy'},
+        {name:'Al Baik', nameAr:'البيك', rating:4.6, desc:'وجبات سريعة شهيرة', descAr:'Famous fast food', allergens:['القمح', 'بيض'], type: 'fast_food'},
+        {name:'Salt', nameAr:'سولت', rating:4.7, desc:'برجر على الشاطئ', descAr:'Beachside burgers', allergens:['القمح', 'منتجات ألبان'], type: 'casual'},
+        {name:'Arabian Tea House', nameAr:'بيت الشاي العربي', rating:4.6, desc:'مأكولات إماراتية تقليدية', descAr:'Traditional Emirati cuisine', allergens:['القمح'], type: 'casual'},
+        {name:'Ravi Restaurant', nameAr:'مطعم رافي', rating:4.5, desc:'مأكولات باكستانية شعبية', descAr:'Popular Pakistani cuisine', allergens:['فول سوداني'], type: 'casual'}
+      ],
+      abudhabi: [
+        {name:'99 Sushi Bar & Restaurant', nameAr:'99 سوشي بار و مطعم', rating:4.7, desc:'مطعم ياباني راقي مع نجمة ميشلان', descAr:'Fine Japanese restaurant with Michelin star', allergens:['سمك', 'جمبري', 'فول سوداني'], type: 'fine_dining'},  
+        {name:'Talea by Antonio Guida', nameAr:'تاليا باني أنطونيو غويدا', rating:4.7, desc:'مطعم إيطالي فخم حائز نجمة ميشلان', descAr:'Luxury Italian restaurant with Michelin star', allergens:['القمح', 'منتجات ألبان', 'بيض'], type: 'fine_dining'},  
+        {name:'Erth', nameAr:'إرث', rating:4.7, desc:'مطعم إماراتي معاصر حائز تقييم عالي', descAr:'Contemporary Emirati restaurant with high rating', allergens:['السمسم', 'القمح'], type: 'casual'},  
+        {name:'Hakkasan Abu Dhabi', nameAr:'هاكاسان أبوظبي', rating:4.7, desc:'مطعم صيني فاخر عالمي', descAr:'Luxury global Chinese restaurant', allergens:['فول سوداني', 'سمسم', 'سمك'], type: 'fine_dining'},  
+        {name:'La Petite Maison Abu Dhabi', nameAr:'لا بيتي مايزون أبوظبي', rating:4.7, desc:'مطعم فرنسي راقي عالمي', descAr:'Fine French global restaurant', allergens:['سمك', 'جمبري', 'منتجات ألبان', 'بيض'], type: 'fine_dining'},
+        {name:'Al Fanar Restaurant', nameAr:'مطعم الفنار', rating:4.5, desc:'مأكولات إماراتية أصيلة', descAr:'Authentic Emirati cuisine', allergens:['القمح', 'سمسم'], type: 'casual'},
+        {name:'Meylas', nameAr:'ميلاس', rating:4.6, desc:'مأكولات إماراتية حديثة', descAr:'Modern Emirati cuisine', allergens:['القمح'], type: 'casual'}
+      ],
+      sharjah: [
+        {name:'Mahrosah Restaurant', nameAr:'مطعم المحروسة', rating:4.9, desc:'مطعم ومخبز عالمي', descAr:'International restaurant and bakery', allergens:['القمح', 'منتجات ألبان', 'بيض', 'فول سوداني'], type: 'casual'},
+        {name:'Yasmina Restaurant', nameAr:'مطعم ياسمينة', rating:4.9, desc:'مطعم بحري ودولي', descAr:'Seafood and international restaurant', allergens:['سمك', 'جمبري', 'محار', 'منتجات ألبان'], type: 'seafood'}, 
+        {name:'Casa Samak', nameAr:'كازا ساماك', rating:4.9, desc:'أطباق بحرية طازجة', descAr:'Fresh seafood', allergens:['سمك', 'جمبري', 'محار'], type: 'seafood'},
+        {name:'La Bamba', nameAr:'لا بامبا', rating:4.8, desc:'مأكولات متوسطية', descAr:'Mediterranean cuisine', allergens:['القمح', 'منتجات ألبان'], type: 'casual'},
+        {name:'Thai Gate', nameAr:'البوابة التايلاندية', rating:4.7, desc:'مأكولات آسيوية', descAr:'Asian cuisine', allergens:['فول سوداني', 'سمسم'], type: 'casual'},
+        {name:'Shababeek', nameAr:'شبابيك', rating:4.6, desc:'مأكولات لبنانية عصرية', descAr:'Modern Lebanese cuisine', allergens:['القمح', 'سمسم'], type: 'casual'}
+      ],
+      ajman: [
+        {name:'Al Zahra Restaurant', nameAr:'مطعم الزهرة', rating:4.5, desc:'مطعم عربي ومشاوي', descAr:'Arabic restaurant with grilled dishes', allergens:['القمح', 'السمسم'], type: 'casual'},
+        {name:'Biryani Pot', nameAr:'بوت البرياني', rating:4.6, desc:'مطعم هندي متخصص بالبرياني', descAr:'Indian restaurant specializing in biryani', allergens:['فول سوداني', 'سمسم', 'القمح'], type: 'casual'},
+        {name:'Casa de Mar', nameAr:'كازا دي مار', rating:4.7, desc:'مأكولات بحرية', descAr:'Seafood', allergens:['سمك', 'جمبري'], type: 'seafood'},
+        {name:'Al Manama', nameAr:'المنامة', rating:4.4, desc:'مأكولات شعبية', descAr:'Traditional food', allergens:['القمح'], type: 'casual'},
+        {name:'Thai Spice', nameAr:'التايلاندي الحار', rating:4.5, desc:'مأكولات تايلاندية', descAr:'Thai cuisine', allergens:['فول سوداني'], type: 'casual'}
+      ],
+      rak: [
+        {name:'Pesto Italian', nameAr:'مطعم بيستو الإيطالي', rating:4.6, desc:'مطعم إيطالي بيتزا وباستا', descAr:'Italian restaurant with pizza and pasta', allergens:['القمح', 'منتجات ألبان', 'بيض'], type: 'casual'},
+        {name:'Fish Market', nameAr:'سوق السمك', rating:4.7, desc:'مأكولات بحرية طازجة', descAr:'Fresh seafood', allergens:['سمك', 'جمبري', 'محار'], type: 'seafood'},
+        {name:'Al Fanar', nameAr:'الفنار', rating:4.5, desc:'مأكولات إماراتية', descAr:'Emirati cuisine', allergens:['القمح'], type: 'casual'},
+        {name:'Bombay Chowpatty', nameAr:'بومباي تشوباتي', rating:4.4, desc:'مأكولات هندية', descAr:'Indian cuisine', allergens:['فول سوداني'], type: 'casual'},
+        {name:'The Grill House', nameAr:'ذا غريل هاوس', rating:4.5, desc:'مشاوي', descAr:'Grills', allergens:['القمح'], type: 'casual'}
+      ],
+      fujairah: [
+        {name:'Azzurro Ristorante', nameAr:'مطعم أزورو', rating:4.6, desc:'مطعم إيطالي ومشاوي', descAr:'Italian restaurant and grills', allergens:['القمح', 'منتجات ألبان', 'بيض'], type: 'casual'},
+        {name:'Beach Restaurant', nameAr:'مطعم الشاطئ', rating:4.5, desc:'مأكولات بحرية متنوعة', descAr:'Various seafood', allergens:['سمك', 'جمبري', 'محار'], type: 'seafood'},
+        {name:'Al Aqah Beach', nameAr:'شاطئ العقة', rating:4.5, desc:'بوفيه عالمي', descAr:'International buffet', allergens:['القمح', 'منتجات ألبان'], type: 'casual'},
+        {name:'Thai Garden', nameAr:'الحديقة التايلاندية', rating:4.4, desc:'مأكولات آسيوية', descAr:'Asian cuisine', allergens:['فول سوداني'], type: 'casual'},
+        {name:'Le Marche', nameAr:'لو مارشيه', rating:4.5, desc:'مأكولات عالمية', descAr:'International cuisine', allergens:['القمح'], type: 'casual'}
+      ],
+      uaq: [
+        {name:'Al Meshwar', nameAr:'مطعم المشوار', rating:4.4, desc:'مأكولات عربية ومشاوي', descAr:'Arabic cuisine and grills', allergens:['القمح'], type: 'casual'},
+        {name:'UQ Seafood', nameAr:'يو كيو للمأكولات البحرية', rating:4.5, desc:'مأكولات بحرية', descAr:'Seafood', allergens:['سمك', 'جمبري', 'محار'], type: 'seafood'},
+        {name:'Biryani House', nameAr:'بيت البرياني', rating:4.3, desc:'مأكولات هندية', descAr:'Indian cuisine', allergens:['فول سوداني'], type: 'casual'},
+        {name:'Al Fanar', nameAr:'الفنار', rating:4.4, desc:'مأكولات شعبية', descAr:'Traditional food', allergens:['القمح'], type: 'casual'},
+        {name:'Ocean View', nameAr:'أوشن فيو', rating:4.5, desc:'مأكولات عالمية', descAr:'International cuisine', allergens:['القمح'], type: 'casual'}
+      ],
+      khorfakkan: [
+        {name:'Al Mabruk', nameAr:'المبروك', rating:4.6, desc:'مأكولات شعبية', descAr:'Traditional food', allergens:['القمح'], type: 'casual'},
+        {name:'Rebou Lebanon', nameAr:'ربوع لبنان', rating:4.5, desc:'مأكولات لبنانية', descAr:'Lebanese cuisine', allergens:['القمح', 'سمسم'], type: 'casual'},
+        {name:'The View', nameAr:'ذا فيو', rating:4.7, desc:'مقهى ومطعم', descAr:'Cafe and restaurant', allergens:['منتجات ألبان'], type: 'casual'}
+      ]
+    };
+
+    // 2. Activities Data
+    const activityDB = {
+      dubai: {
+        morning: [
+          {t:'Dubai Frame', tAr:'برواز دبي', d:'View old and new Dubai', outdoor: false}, 
+          {t:'Kite Beach', tAr:'شاطئ كايت', d:'Morning walk by the beach', outdoor: true},
+          {t:'Miracle Garden', tAr:'حديقة الزهور', d:'Walk among millions of flowers', outdoor: true},
+          {t:'Ras Al Khor Sanctuary', tAr:'محمية رأس الخور', d:'Watch flamingos', outdoor: true},
+          {t:'Jumeirah Mosque', tAr:'مسجد جميرا', d:'Cultural tour', outdoor: false},
+          {t:'Al Fahidi District', tAr:'حي الفهيدي', d:'Historical tour', outdoor: true},
+          {t:'Arabian Horse Farm', tAr:'مزرعة الخيول العربية', d:'See beautiful horses', outdoor: true},
+          {t:'Tropical Fruits Farm', tAr:'مزرعة الفواكه الاستوائية', d:'Fresh fruits tour', outdoor: true}
+        ],
+        afternoon: [
+          {t:'Dubai Mall', tAr:'دبي مول', d:'Shopping and Aquarium', outdoor: false}, 
+          {t:'Museum of the Future', tAr:'متحف المستقبل', d:'Explore future technology', outdoor: false},
+          {t:'Mall of the Emirates', tAr:'مول الإمارات', d:'Shopping and Ski Dubai', outdoor: false},
+          {t:'IMG Worlds', tAr:'آي إم جي', d:'Indoor theme park', outdoor: false},
+          {t:'Ski Dubai', tAr:'سكي دبي', d:'Indoor skiing', outdoor: false},
+          {t:'Dubai Museum', tAr:'متحف دبي', d:'Learn about history', outdoor: false},
+          {t:'Ibn Battuta Mall', tAr:'ابن بطوطة مول', d:'Themed shopping', outdoor: false},
+          {t:'Mercato Mall', tAr:'ميركاتو مول', d:'Italian style mall', outdoor: false}
+        ],
+        evening: [
+          {t:'Global Village', tAr:'القرية العالمية', d:'Cultural entertainment', outdoor: true}, 
+          {t:'Dubai Fountain', tAr:'نافورة دبي', d:'Water and light show', outdoor: true},
+          {t:'Dubai Marina', tAr:'دبي مارينا', d:'Walk by the canal', outdoor: true},
+          {t:'JBR Walk', tAr:'ممشى جي بي آر', d:'Beachside walk', outdoor: true},
+          {t:'La Mer', tAr:'لا مير', d:'Beachfront dining and fun', outdoor: true},
+          {t:'City Walk', tAr:'سيتي ووك', d:'Urban lifestyle', outdoor: true},
+          {t:'Bluewaters Island', tAr:'جزيرة بلوواترز', d:'Ain Dubai views', outdoor: true},
+          {t:'Dubai Opera', tAr:'دبي أوبرا', d:'Watch a show', outdoor: false}
+        ]
+      },
+      abudhabi: {
+        morning: [
+          {t:'Sheikh Zayed Mosque', tAr:'جامع الشيخ زايد', d:'Architectural masterpiece', outdoor: true}, 
+          {t:'Qasr Al Watan', tAr:'قصر الوطن', d:'Presidential palace tour', outdoor: false},
+          {t:'Al Wathba Farm', tAr:'مزرعة الوثبة', d:'Nature and agriculture', outdoor: true},
+          {t:'Al Maha Farm', tAr:'مزرعة المها', d:'See local animals', outdoor: true},
+          {t:'Organic Fruits Farm', tAr:'مزرعة الفواكه العضوية', d:'Fresh produce', outdoor: true},
+          {t:'Flower Farm', tAr:'مزرعة الزهور', d:'Beautiful blooms', outdoor: true}
+        ],
+        afternoon: [
+          {t:'Louvre Abu Dhabi', tAr:'متحف اللوفر', d:'Art and civilization', outdoor: false},
+          {t:'Ferrari World', tAr:'عالم فيراري', d:'Thrilling rides', outdoor: false}, 
+          {t:'Warner Bros World', tAr:'عالم وارنر براذرز', d:'Indoor theme park', outdoor: false},
+          {t:'Yas Mall', tAr:'ياس مول', d:'Shopping and dining', outdoor: false},
+          {t:'The Galleria', tAr:'الغاليريا', d:'Luxury shopping', outdoor: false},
+          {t:'Marina Mall', tAr:'مارينا مول', d:'Shopping with a view', outdoor: false},
+          {t:'CLYMB Abu Dhabi', tAr:'كليمب', d:'Indoor climbing', outdoor: false}
+        ],
+        evening: [
+          {t:'Corniche', tAr:'الكورنيش', d:'Evening walk', outdoor: true}, 
+          {t:'Yas Marina', tAr:'مرسى ياس', d:'Nightlife and views', outdoor: true},
+          {t:'Emirates Palace', tAr:'قصر الإمارات', d:'Luxury visit', outdoor: false},
+          {t:'Yas Waterworld', tAr:'ياس ووتروورلد', d:'Water park fun', outdoor: true},
+          {t:'SeaWorld', tAr:'سي وورلد', d:'Marine life theme park', outdoor: false},
+          {t:'Etihad Arena', tAr:'الاتحاد أرينا', d:'Events and shows', outdoor: false},
+          {t:'Saadiyat Island', tAr:'جزيرة السعديات', d:'Cultural district', outdoor: true}
+        ]
+      },
+      sharjah: {
+        morning: [
+          {t:'Islamic Museum', tAr:'متحف الحضارة الإسلامية', d:'History and culture', outdoor: false},
+          {t:'Al Noor Mosque', tAr:'مسجد النور', d:'Beautiful architecture', outdoor: false},
+          {t:'Al Safa Park', tAr:'حديقة الصفا', d:'Morning walk', outdoor: true},
+          {t:'Palm Farm', tAr:'مزرعة النخيل', d:'Date palms tour', outdoor: true},
+          {t:'Flower Farm', tAr:'مزرعة الزهور', d:'Colorful nature', outdoor: true}
+        ],
+        afternoon: [
+          {t:'Sharjah Aquarium', tAr:'مربى الشارقة للأحياء المائية', d:'Marine life', outdoor: false},
+          {t:'Art Museum', tAr:'متحف الفنون', d:'Fine arts', outdoor: false},
+          {t:'City Centre Sharjah', tAr:'سيتي سنتر الشارقة', d:'Shopping', outdoor: false},
+          {t:'Sahara Centre', tAr:'صحارى سنتر', d:'Mall visit', outdoor: false},
+          {t:'Rain Room', tAr:'غرفة المطر', d:'Unique art installation', outdoor: false},
+          {t:'Science Museum', tAr:'متحف العلوم', d:'Educational fun', outdoor: false}
+        ],
+        evening: [
+          {t:'Al Majaz Waterfront', tAr:'واجهة المجاز', d:'Fountain and dining', outdoor: true},
+          {t:'Al Qasba', tAr:'القصباء', d:'Canal walk', outdoor: true},
+          {t:'Al Noor Island', tAr:'جزيرة النور', d:'Butterfly house and lights', outdoor: true},
+          {t:'Desert Safari', tAr:'سفاري الصحراء', d:'Dune bashing', outdoor: true},
+          {t:'Adventure Golf', tAr:'مغامرة الجولف', d:'Mini golf', outdoor: true}
+        ]
+      },
+      ajman: {
+        morning: [
+          {t:'Ajman Museum', tAr:'متحف عجمان', d:'Local history', outdoor: false},
+          {t:'Al Zorah Reserve', tAr:'محمية الزوراء', d:'Mangroves and birds', outdoor: true},
+          {t:'Al Marjan Farm', tAr:'مزرعة المرجان', d:'Fresh vegetables', outdoor: true},
+          {t:'Palm Farm', tAr:'مزرعة النخيل', d:'Nature walk', outdoor: true}
+        ],
+        afternoon: [
+          {t:'City Centre Ajman', tAr:'سيتي سنتر عجمان', d:'Shopping', outdoor: false},
+          {t:'China Mall', tAr:'السوق الصيني', d:'Bargain shopping', outdoor: false},
+          {t:'VR Center', tAr:'مركز الواقع الافتراضي', d:'Gaming', outdoor: false}
+        ],
+        evening: [
+          {t:'Ajman Corniche', tAr:'كورنيش عجمان', d:'Sea breeze', outdoor: true},
+          {t:'Ajman Marina', tAr:'مارينا عجمان', d:'Evening stroll', outdoor: true},
+          {t:'Mini Golf', tAr:'ميني جولف', d:'Family fun', outdoor: true},
+          {t:'Trampoline Park', tAr:'حديقة الترامبولين', d:'Active fun', outdoor: false}
+        ]
+      },
+      rak: {
+        morning: [
+          {t:'Jebel Jais', tAr:'جبل جيس', d:'Mountain views', outdoor: true},
+          {t:'Dhayah Fort', tAr:'قلعة ضاية', d:'Historic fort', outdoor: true},
+          {t:'Jebel Jais Farm', tAr:'مزرعة جبل جيس', d:'Mountain farm', outdoor: true},
+          {t:'Organic Fruits Farm', tAr:'مزرعة الفواكه العضوية', d:'Fresh picking', outdoor: true}
+        ],
+        afternoon: [
+          {t:'Al Hamra Mall', tAr:'الحمراء مول', d:'Shopping', outdoor: false},
+          {t:'Manar Mall', tAr:'منار مول', d:'Shopping and entertainment', outdoor: false},
+          {t:'National Museum', tAr:'المتحف الوطني', d:'History', outdoor: false}
+        ],
+        evening: [
+          {t:'Al Hamra Village', tAr:'قرية الحمراء', d:'Walk and dine', outdoor: true},
+          {t:'Jebel Jais Zipline', tAr:'زيب لاين جبل جيس', d:'Adventure', outdoor: true},
+          {t:'Khatt Springs', tAr:'عين خت', d:'Hot springs', outdoor: true},
+          {t:'Marjan Island', tAr:'جزيرة المرجان', d:'Beach walk', outdoor: true}
+        ]
+      },
+      fujairah: {
+        morning: [
+          {t:'Fujairah Fort', tAr:'قلعة الفجيرة', d:'History', outdoor: true},
+          {t:'Al Badiyah Mosque', tAr:'مسجد البدية', d:'Oldest mosque', outdoor: true},
+          {t:'Fujairah Farm', tAr:'مزرعة الفجيرة', d:'Local produce', outdoor: true},
+          {t:'Flower Farm', tAr:'مزرعة الزهور', d:'Nature', outdoor: true}
+        ],
+        afternoon: [
+          {t:'City Centre Fujairah', tAr:'سيتي سنتر الفجيرة', d:'Shopping', outdoor: false},
+          {t:'Fujairah Museum', tAr:'متحف الفجيرة', d:'Artifacts', outdoor: false}
+        ],
+        evening: [
+          {t:'Snoopy Island', tAr:'جزيرة سنوبي', d:'Views and snorkeling', outdoor: true},
+          {t:'Fujairah Corniche', tAr:'كورنيش الفجيرة', d:'Sea walk', outdoor: true},
+          {t:'Wadi Wurayah', tAr:'وادي الوريعة', d:'Nature reserve', outdoor: true}
+        ]
+      },
+      uaq: {
+        morning: [
+          {t:'UAQ Fort', tAr:'حصن أم القيوين', d:'Museum', outdoor: true},
+          {t:'Siniya Island', tAr:'جزيرة السينية', d:'Nature', outdoor: true},
+          {t:'UAQ Farm', tAr:'مزرعة أم القيوين', d:'Agriculture', outdoor: true}
+        ],
+        afternoon: [
+          {t:'Mall of UAQ', tAr:'مول أم القيوين', d:'Shopping', outdoor: false},
+          {t:'Indoor Skating', tAr:'تزلج داخلي', d:'Fun activity', outdoor: false}
+        ],
+        evening: [
+          {t:'Dreamland Aqua Park', tAr:'دريم لاند', d:'Water park', outdoor: true},
+          {t:'Mangrove Beach', tAr:'شاطئ القرم', d:'Nature walk', outdoor: true},
+          {t:'UAQ Corniche', tAr:'كورنيش أم القيوين', d:'Evening relax', outdoor: true}
+        ]
+      },
+      khorfakkan: {
+        morning: [
+          {t:'Al Rafisah Dam', tAr:'سد الرفيصة', d:'Boating and views', outdoor: true},
+          {t:'Shees Park', tAr:'حديقة شيص', d:'Mountain park', outdoor: true},
+          {t:'Rafisah Farm', tAr:'مزرعة الرفيصة', d:'Nature', outdoor: true}
+        ],
+        afternoon: [
+          {t:'Souq Sharq', tAr:'سوق شرق', d:'Traditional market', outdoor: false},
+          {t:'Khorfakkan Coop', tAr:'جمعية خورفكان', d:'Local shopping', outdoor: false}
+        ],
+        evening: [
+          {t:'Amphitheatre', tAr:'المدرج', d:'Roman style theatre', outdoor: true},
+          {t:'Khorfakkan Beach', tAr:'شاطئ خورفكان', d:'Beach fun', outdoor: true},
+          {t:'Waterfall', tAr:'الشلال', d:'Man-made waterfall', outdoor: true}
+        ]
+      },
+      // Default fallback for other cities
+      default: {
+        morning: [{t:'Local Museum', tAr:'المتحف المحلي', d:'Discover history', outdoor: false}, {t:'City Park', tAr:'حديقة المدينة', d:'Morning relaxation', outdoor: true}],
+        afternoon: [{t:'City Center Mall', tAr:'سيتي سنتر', d:'Shopping', outdoor: false}, {t:'Traditional Souq', tAr:'السوق الشعبي', d:'Local goods', outdoor: true}],
+        evening: [{t:'Corniche Walk', tAr:'ممشى الكورنيش', d:'Sea breeze', outdoor: true}, {t:'Cinema', tAr:'السينما', d:'Watch a movie', outdoor: false}]
+      }
+    };
+
+    // ==================== LOGIC ====================
+
+    let currentPlanData = null;
+    let toastTimeout;
+
+    function showError(message) {
+      const toast = document.getElementById('error-toast');
+      if (!toast) return;
+      toast.innerText = message;
+      toast.classList.add('show');
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.remove('show');
+      }, 3500);
+    }
+
+    async function getWeatherData() {
+      try {
+        const controller = new AbortController();
+        const timeoutId = setTimeout(() => controller.abort(), 2000);
+        const response = await fetch('http://192.168.0.168/HAYYAK/api/data.php', { signal: controller.signal });
+        clearTimeout(timeoutId);
+        const data = await response.json();
+        if (data.success) {
+          return { ...data.data, source: 'live' };
+        }
+        throw new Error('API Error');
+      } catch (e) {
+        const lang = (JSON.parse(localStorage.getItem('hayyak_user_profile') || '{}').language || 'ar');
+        showError(lang === 'ar' ? 'فشل الاتصال بالخادم، سيتم استخدام بيانات محاكاة.' : 'Server connection failed, using simulated data.');
+        return simulateWeather();
+      }
+    }
+
+    function simulateWeather() {
+      const rand = Math.random() * 100;
+      // 66% Perfect, 15% Cold, 15% Hot, 4% Bad
+      if (rand < 66) {
+        return { temperature: 24, humidity: 45, aqi: 30, condition: 'perfect', source: 'simulated' };
+      } else if (rand < 81) { // 66 + 15
+        return { temperature: 15, humidity: 40, aqi: 40, condition: 'cold', source: 'simulated' };
+      } else if (rand < 96) { // 81 + 15
+        return { temperature: 38, humidity: 60, aqi: 80, condition: 'hot', source: 'simulated' };
+      } else {
+        return { temperature: 42, humidity: 85, aqi: 160, condition: 'bad', source: 'simulated' };
+      }
+    }
+
+    async function generatePlan() {
+      document.getElementById('plan-result').style.display = 'none';
+      document.getElementById('loading').style.display = 'block';
+
+      const profile = JSON.parse(localStorage.getItem('hayyak_user_profile') || '{}');
+      const lang = profile.language || 'ar';
+      const isAr = lang === 'ar';
+
+      // Weather Logic
+      const weather = await getWeatherData();
+      let weatherNote = '';
+      let avoidOutdoor = false;
+      let outfitSuggestion = '';
+
+      if (weather.source === 'live') {
+         if (weather.aqi > 100 || weather.temperature > 40) weather.condition = 'bad';
+         else if (weather.temperature > 33) weather.condition = 'hot';
+         else if (weather.temperature < 15) weather.condition = 'cold';
+         else weather.condition = 'perfect';
+      }
+
+      if (weather.condition === 'bad') {
+        avoidOutdoor = true;
+        weatherNote = isAr ? '⚠️ الجو سيء، تم اختيار أنشطة داخلية.' : '⚠️ Weather is bad, indoor activities selected.';
+        outfitSuggestion = isAr ? '🏠 ملابس مريحة للأماكن المغلقة.' : '🏠 Comfortable indoor clothing.';
+      } else if (weather.condition === 'hot') {
+        avoidOutdoor = true;
+        weatherNote = isAr ? '☀️ الجو حار، تم تفضيل الأماكن المغلقة.' : '☀️ It\'s hot, preferring indoors.';
+        outfitSuggestion = isAr ? '👕 ملابس خفيفة، نظارة شمسية، وقبعة.' : '👕 Light clothes, sunglasses, and a hat.';
+      } else if (weather.condition === 'cold') {
+        weatherNote = isAr ? '❄️ الجو بارد، استمتع ولكن ارتدِ ملابس دافئة.' : '❄️ It\'s cold, enjoy but dress warmly.';
+        outfitSuggestion = isAr ? '🧥 جاكيت، وشاح، وملابس دافئة.' : '🧥 Jacket, scarf, and warm clothes.';
+      } else {
+        weatherNote = isAr ? '✨ الجو رائع للأنشطة الخارجية!' : '✨ Weather is perfect for outdoors!';
+        outfitSuggestion = isAr ? '👟 ملابس كاجوال مريحة.' : '👟 Casual comfortable wear.';
+      }
+      
+      // 1. Determine City
+      const cityMap = {
+        'Abu Dhabi': 'abudhabi', 'Dubai': 'dubai', 'Sharjah': 'sharjah',
+        'Ajman': 'ajman', 'Umm Al Quwain': 'uaq', 'Ras Al Khaimah': 'rak', 'Fujairah': 'fujairah'
+      };
+      const userCity = cityMap[profile.emirate] || 'dubai';
+
+      // 2. Get Restaurants for City
+      let availableRestaurants = restaurantDB[userCity] || restaurantDB['dubai'];
+
+      // 3. Filter by Allergies
+      if (profile.allergies && profile.allergies.length > 0) {
+        const userAllergies = profile.allergies.map(a => a.toLowerCase());
+        availableRestaurants = availableRestaurants.filter(r => {
+          if (!r.allergens) return true;
+          // Check if restaurant has any allergen that matches user's allergies
+          // Note: Data in DB is in Arabic, user profile might be mixed. 
+          // Simple check: string inclusion
+          const hasConflict = r.allergens.some(allergen => {
+             return userAllergies.some(ua => 
+               ua.includes(allergen) || allergen.includes(ua) || 
+               (ua.includes('Milk') && allergen.includes('ألبان')) ||
+               (ua.includes('Nuts') && allergen.includes('مكسرات')) ||
+               (ua.includes('Seafood') && (allergen.includes('سمك') || allergen.includes('جمبري')))
+             );
+          });
+          return !hasConflict;
+        });
+      }
+
+      // 4. Filter by Diseases (Disses)
+      if (profile.medicalConditions && profile.medicalConditions.length > 0) {
+        const conditions = profile.medicalConditions.map(c => c.toLowerCase());
+        
+        // Diabetes Logic: Avoid Fast Food, Sweets
+        if (conditions.some(c => c.includes('diabetes') || c.includes('السكري'))) {
+           availableRestaurants = availableRestaurants.filter(r => 
+             r.type !== 'fast_food' && 
+             !r.desc.toLowerCase().includes('sweet') && 
+             !r.descAr.includes('حلويات')
+           );
+           // Prioritize healthy
+           availableRestaurants.sort((a, b) => (b.type === 'healthy' ? 1 : 0) - (a.type === 'healthy' ? 1 : 0));
+        }
+
+        // High Blood Pressure: Avoid Fast Food (High Sodium)
+        if (conditions.some(c => c.includes('pressure') || c.includes('ضغط'))) {
+           availableRestaurants = availableRestaurants.filter(r => r.type !== 'fast_food');
+        }
+      }
+
+      // 5. Prioritize by Food Preferences
+      if (profile.foodPreferences && profile.foodPreferences.length > 0) {
+        const prefs = profile.foodPreferences.map(p => p.toLowerCase());
+        availableRestaurants.sort((a, b) => {
+          const aScore = prefs.some(p => (a.desc + a.descAr).toLowerCase().includes(p)) ? 1 : 0;
+          const bScore = prefs.some(p => (b.desc + b.descAr).toLowerCase().includes(p)) ? 1 : 0;
+          return bScore - aScore;
+        });
+      }
+
+      // 6. Select Restaurants (Lunch & Dinner)
+      // Fallback if filtered list is empty
+      if (availableRestaurants.length === 0) {
+        availableRestaurants = restaurantDB[userCity] || restaurantDB['dubai'];
+      }
+      
+      const lunchSpot = availableRestaurants[0];
+      // Try to find a different one for dinner
+      const dinnerSpot = availableRestaurants.length > 1 ? availableRestaurants[1] : availableRestaurants[0];
+
+      // 7. Select Activities
+      const cityActs = activityDB[userCity] || activityDB['default'];
+      
+      const filterActs = (acts) => {
+        if (!avoidOutdoor) return acts;
+        const indoor = acts.filter(a => !a.outdoor);
+        return indoor.length > 0 ? indoor : acts;
+      };
+
+      const morningOptions = filterActs(cityActs.morning);
+      const afternoonOptions = filterActs(cityActs.afternoon);
+      const eveningOptions = filterActs(cityActs.evening);
+
+      const morningAct = morningOptions[Math.floor(Math.random() * morningOptions.length)];
+      const afternoonAct = afternoonOptions[Math.floor(Math.random() * afternoonOptions.length)];
+      const eveningAct = eveningOptions[Math.floor(Math.random() * eveningOptions.length)];
+
+      currentPlanData = {
+        date: new Date().toISOString(),
+        weather: weather,
+        morning: morningAct,
+        lunch: lunchSpot,
+        afternoon: afternoonAct,
+        dinner: dinnerSpot,
+        evening: eveningAct,
+        outfit: outfitSuggestion
+      };
+
+      const html = `
+          <div style="background:var(--card); padding:10px; border-radius:10px; margin-bottom:20px; border:1px solid var(--accent); font-size:14px; text-align:center;">
+            <div style="margin-bottom:5px;">${weatherNote}</div>
+            <div style="font-weight:bold; color:var(--primary);">${isAr ? 'مقترح الملابس:' : 'Outfit Suggestion:'} ${outfitSuggestion}</div>
+          </div>
+          <div class="timeline-item">
+            <div class="time-label">09:00 ${isAr ? 'صباحاً' : 'AM'}</div>
+            <div class="activity-card">
+              <div class="activity-title">☀️ ${isAr ? morningAct.tAr : morningAct.t}</div>
+              <div class="activity-desc">${isAr ? morningAct.d : morningAct.d}</div>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="time-label">01:00 ${isAr ? 'ظهراً' : 'PM'}</div>
+            <div class="activity-card">
+              <div class="activity-title">🍽️ ${isAr ? lunchSpot.nameAr : lunchSpot.name}</div>
+              <div class="activity-desc">${isAr ? lunchSpot.descAr : lunchSpot.desc}</div>
+              ${lunchSpot.type === 'healthy' ? `<div style="color:green; font-size:11px; margin-top:4px;">${isAr ? '✅ خيار صحي مناسب لك' : '✅ Healthy choice for you'}</div>` : ''}
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="time-label">04:00 ${isAr ? 'عصراً' : 'PM'}</div>
+            <div class="activity-card">
+              <div class="activity-title">🎡 ${isAr ? afternoonAct.tAr : afternoonAct.t}</div>
+              <div class="activity-desc">${isAr ? afternoonAct.d : afternoonAct.d}</div>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="time-label">08:00 ${isAr ? 'مساءً' : 'PM'}</div>
+            <div class="activity-card">
+              <div class="activity-title">🌙 ${isAr ? dinnerSpot.nameAr : dinnerSpot.name}</div>
+              <div class="activity-desc">${isAr ? dinnerSpot.descAr : dinnerSpot.desc}</div>
+            </div>
+          </div>
+          <button class="btn" onclick="saveCurrentPlan()" style="margin-top:10px;">${isAr ? '💾 حفظ الخطة في الملف الشخصي' : '💾 Save Plan to Profile'}</button>
+        `;
+
+      document.getElementById('timeline-container').innerHTML = html;
+      document.getElementById('loading').style.display = 'none';
+      document.getElementById('plan-result').style.display = 'block';
+    }
+
+    function showManualPlanForm() {
+      document.getElementById('manual-plan-form').style.display = 'block';
+      document.getElementById('plan-result').style.display = 'none';
+      document.getElementById('loading').style.display = 'none';
+      
+      // Translate placeholders
+      const isAr = (JSON.parse(localStorage.getItem('hayyak_user_profile') || '{}').language || 'ar') === 'ar';
+      const inputs = document.querySelectorAll('#manual-plan-form input');
+      inputs.forEach(input => {
+        input.placeholder = isAr ? 'أدخل النشاط...' : 'Enter activity...';
+      });
+    }
+
+    function cancelManualPlan() {
+      document.getElementById('manual-plan-form').style.display = 'none';
+    }
+
+    function saveManualPlan() {
+      const morning = document.getElementById('manual-morning').value;
+      const lunch = document.getElementById('manual-lunch').value;
+      const afternoon = document.getElementById('manual-afternoon').value;
+      const evening = document.getElementById('manual-evening').value;
+      const dinner = document.getElementById('manual-dinner').value;
+      
+      const profile = JSON.parse(localStorage.getItem('hayyak_user_profile') || '{}');
+      const isAr = (profile.language || 'ar') === 'ar';
+
+      if (!morning && !lunch && !afternoon && !evening && !dinner) {
+        showError(isAr ? 'الرجاء إدخال نشاط واحد على الأقل' : 'Please enter at least one activity');
+        return;
+      }
+
+      currentPlanData = {
+        date: new Date().toISOString(),
+        weather: { temperature: 25, condition: 'manual' }, // Dummy weather for manual plan
+        morning: { t: morning, tAr: morning, d: '', dAr: '' },
+        lunch: { name: lunch, nameAr: lunch, desc: '', descAr: '' },
+        afternoon: { t: afternoon, tAr: afternoon, d: '', dAr: '' },
+        evening: { t: evening, tAr: evening, d: '', dAr: '' },
+        dinner: { name: dinner, nameAr: dinner, desc: '', descAr: '' },
+        outfit: isAr ? 'حسب اختيارك' : 'Your choice'
+      };
+
+      profile.savedPlan = currentPlanData;
+      localStorage.setItem('hayyak_user_profile', JSON.stringify(profile));
+      
+      alert(isAr ? 'تم حفظ الخطة بنجاح!' : 'Plan saved successfully!');
+      document.getElementById('manual-plan-form').style.display = 'none';
+      // Optionally show the plan immediately? For now just save.
+    }
+
+    function saveCurrentPlan() {
+      if (!currentPlanData) return;
+      const profile = JSON.parse(localStorage.getItem('hayyak_user_profile') || '{}');
+      profile.savedPlan = currentPlanData;
+      localStorage.setItem('hayyak_user_profile', JSON.stringify(profile));
+      alert(profile.language === 'ar' ? 'تم حفظ الخطة بنجاح!' : 'Plan saved successfully!');
+    }
+
+    // Apply Theme
+    const profile = JSON.parse(localStorage.getItem('hayyak_user_profile') || '{}');
+    if (profile.theme === 'dark') {
+      document.documentElement.setAttribute('data-theme', 'dark');
+    }
+  </script>
+</body>
+</html>

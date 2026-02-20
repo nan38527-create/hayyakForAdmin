@@ -1,0 +1,3802 @@
+[
+    {
+        "timestamp": 1771075771,
+        "temperature": 26.4,
+        "humidity": 67.8,
+        "air_quality_level": "good",
+        "aqi": 18,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 159,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771074026,
+        "temperature": 26.4,
+        "humidity": 67.7,
+        "air_quality_level": "good",
+        "aqi": 16,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 159,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771074015,
+        "temperature": 26.4,
+        "humidity": 67.7,
+        "air_quality_level": "good",
+        "aqi": 15,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 158,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771074005,
+        "temperature": 26.4,
+        "humidity": 67.6,
+        "air_quality_level": "good",
+        "aqi": 15,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 160,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073994,
+        "temperature": 26.4,
+        "humidity": 67.5,
+        "air_quality_level": "good",
+        "aqi": 15,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 161,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073983,
+        "temperature": 26.5,
+        "humidity": 67.5,
+        "air_quality_level": "good",
+        "aqi": 16,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 158,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073973,
+        "temperature": 26.5,
+        "humidity": 67.4,
+        "air_quality_level": "good",
+        "aqi": 16,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 159,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073962,
+        "temperature": 26.5,
+        "humidity": 67.3,
+        "air_quality_level": "good",
+        "aqi": 15,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 159,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073952,
+        "temperature": 26.6,
+        "humidity": 67.3,
+        "air_quality_level": "good",
+        "aqi": 14,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 159,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073944,
+        "temperature": 26.6,
+        "humidity": 67.2,
+        "air_quality_level": "good",
+        "aqi": 15,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 159,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073934,
+        "temperature": 26.6,
+        "humidity": 67.2,
+        "air_quality_level": "good",
+        "aqi": 14,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 159,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073920,
+        "temperature": 26.6,
+        "humidity": 67.2,
+        "air_quality_level": "good",
+        "aqi": 16,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 158,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073910,
+        "temperature": 26.6,
+        "humidity": 67.4,
+        "air_quality_level": "good",
+        "aqi": 19,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 157,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073899,
+        "temperature": 26.6,
+        "humidity": 67.7,
+        "air_quality_level": "good",
+        "aqi": 21,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 157,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073888,
+        "temperature": 26.6,
+        "humidity": 68.5,
+        "air_quality_level": "good",
+        "aqi": 20,
+        "overcrowding_level": "high",
+        "overcrowding_percent": 51,
+        "motion": false,
+        "sound_raw": 157,
+        "ir_obstacle": true,
+        "distance_cm": 32,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073878,
+        "temperature": 26.6,
+        "humidity": 70.7,
+        "air_quality_level": "good",
+        "aqi": 24,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 158,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073867,
+        "temperature": 26.6,
+        "humidity": 68,
+        "air_quality_level": "good",
+        "aqi": 22,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 159,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073857,
+        "temperature": 26.6,
+        "humidity": 67.5,
+        "air_quality_level": "good",
+        "aqi": 29,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 159,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073846,
+        "temperature": 26.5,
+        "humidity": 67.6,
+        "air_quality_level": "good",
+        "aqi": 11,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 160,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073836,
+        "temperature": 26.5,
+        "humidity": 68,
+        "air_quality_level": "good",
+        "aqi": 7,
+        "overcrowding_level": "high",
+        "overcrowding_percent": 50,
+        "motion": false,
+        "sound_raw": 128,
+        "ir_obstacle": true,
+        "distance_cm": 40,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073810,
+        "temperature": 26.5,
+        "humidity": 69.3,
+        "air_quality_level": "good",
+        "aqi": 29,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 162,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073808,
+        "temperature": 26.5,
+        "humidity": 69.3,
+        "air_quality_level": "good",
+        "aqi": 32,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 162,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073807,
+        "temperature": 26.5,
+        "humidity": 70.1,
+        "air_quality_level": "good",
+        "aqi": 33,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 162,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073805,
+        "temperature": 26.5,
+        "humidity": 70.1,
+        "air_quality_level": "good",
+        "aqi": 35,
+        "overcrowding_level": "high",
+        "overcrowding_percent": 51,
+        "motion": false,
+        "sound_raw": 162,
+        "ir_obstacle": true,
+        "distance_cm": 29,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073804,
+        "temperature": 26.5,
+        "humidity": 68.9,
+        "air_quality_level": "good",
+        "aqi": 36,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 161,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073802,
+        "temperature": 26.5,
+        "humidity": 68.9,
+        "air_quality_level": "good",
+        "aqi": 36,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 162,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073801,
+        "temperature": 26.5,
+        "humidity": 68.4,
+        "air_quality_level": "good",
+        "aqi": 34,
+        "overcrowding_level": "high",
+        "overcrowding_percent": 51,
+        "motion": false,
+        "sound_raw": 161,
+        "ir_obstacle": true,
+        "distance_cm": 29,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073799,
+        "temperature": 26.5,
+        "humidity": 68.4,
+        "air_quality_level": "good",
+        "aqi": 34,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 161,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073798,
+        "temperature": 26.4,
+        "humidity": 68.4,
+        "air_quality_level": "good",
+        "aqi": 32,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 161,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073795,
+        "temperature": 26.4,
+        "humidity": 68.4,
+        "air_quality_level": "good",
+        "aqi": 24,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 161,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073793,
+        "temperature": 26.4,
+        "humidity": 68,
+        "air_quality_level": "good",
+        "aqi": 27,
+        "overcrowding_level": "low",
+        "overcrowding_percent": 1,
+        "motion": false,
+        "sound_raw": 161,
+        "ir_obstacle": false,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073791,
+        "temperature": 26.4,
+        "humidity": 68,
+        "air_quality_level": "good",
+        "aqi": 27,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 161,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073790,
+        "temperature": 26.4,
+        "humidity": 68,
+        "air_quality_level": "good",
+        "aqi": 29,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 160,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073788,
+        "temperature": 26.4,
+        "humidity": 68,
+        "air_quality_level": "good",
+        "aqi": 28,
+        "overcrowding_level": "high",
+        "overcrowding_percent": 51,
+        "motion": false,
+        "sound_raw": 160,
+        "ir_obstacle": true,
+        "distance_cm": 29,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073787,
+        "temperature": 26.4,
+        "humidity": 68.1,
+        "air_quality_level": "good",
+        "aqi": 28,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 161,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073785,
+        "temperature": 26.4,
+        "humidity": 68.1,
+        "air_quality_level": "good",
+        "aqi": 26,
+        "overcrowding_level": "high",
+        "overcrowding_percent": 51,
+        "motion": false,
+        "sound_raw": 161,
+        "ir_obstacle": true,
+        "distance_cm": 30,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073784,
+        "temperature": 26.4,
+        "humidity": 68.3,
+        "air_quality_level": "good",
+        "aqi": 20,
+        "overcrowding_level": "high",
+        "overcrowding_percent": 51,
+        "motion": false,
+        "sound_raw": 162,
+        "ir_obstacle": true,
+        "distance_cm": 36,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073782,
+        "temperature": 26.4,
+        "humidity": 68.3,
+        "air_quality_level": "good",
+        "aqi": 20,
+        "overcrowding_level": "high",
+        "overcrowding_percent": 51,
+        "motion": false,
+        "sound_raw": 162,
+        "ir_obstacle": true,
+        "distance_cm": 49,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073780,
+        "temperature": 26.4,
+        "humidity": 68.2,
+        "air_quality_level": "good",
+        "aqi": 19,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 162,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073779,
+        "temperature": 26.4,
+        "humidity": 68.2,
+        "air_quality_level": "good",
+        "aqi": 18,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 162,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073777,
+        "temperature": 26.4,
+        "humidity": 68,
+        "air_quality_level": "good",
+        "aqi": 16,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 162,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073776,
+        "temperature": 26.4,
+        "humidity": 68,
+        "air_quality_level": "good",
+        "aqi": 16,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 162,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073774,
+        "temperature": 26.4,
+        "humidity": 68.3,
+        "air_quality_level": "good",
+        "aqi": 14,
+        "overcrowding_level": "high",
+        "overcrowding_percent": 51,
+        "motion": false,
+        "sound_raw": 162,
+        "ir_obstacle": true,
+        "distance_cm": 37,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073772,
+        "temperature": 26.4,
+        "humidity": 68.3,
+        "air_quality_level": "good",
+        "aqi": 13,
+        "overcrowding_level": "high",
+        "overcrowding_percent": 51,
+        "motion": false,
+        "sound_raw": 162,
+        "ir_obstacle": true,
+        "distance_cm": 38,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073771,
+        "temperature": 26.4,
+        "humidity": 68.7,
+        "air_quality_level": "good",
+        "aqi": 12,
+        "overcrowding_level": "high",
+        "overcrowding_percent": 51,
+        "motion": false,
+        "sound_raw": 162,
+        "ir_obstacle": true,
+        "distance_cm": 36,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073767,
+        "temperature": 26.4,
+        "humidity": 68.7,
+        "air_quality_level": "good",
+        "aqi": 12,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 162,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073765,
+        "temperature": 26.4,
+        "humidity": 69.1,
+        "air_quality_level": "good",
+        "aqi": 13,
+        "overcrowding_level": "high",
+        "overcrowding_percent": 51,
+        "motion": false,
+        "sound_raw": 162,
+        "ir_obstacle": true,
+        "distance_cm": 34,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073763,
+        "temperature": 26.4,
+        "humidity": 69.1,
+        "air_quality_level": "good",
+        "aqi": 13,
+        "overcrowding_level": "high",
+        "overcrowding_percent": 51,
+        "motion": false,
+        "sound_raw": 162,
+        "ir_obstacle": true,
+        "distance_cm": 32,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073762,
+        "temperature": 26.4,
+        "humidity": 69.5,
+        "air_quality_level": "good",
+        "aqi": 14,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 161,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073757,
+        "temperature": 26.4,
+        "humidity": 69.5,
+        "air_quality_level": "good",
+        "aqi": 15,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 161,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073756,
+        "temperature": 26.4,
+        "humidity": 70.6,
+        "air_quality_level": "good",
+        "aqi": 14,
+        "overcrowding_level": "high",
+        "overcrowding_percent": 51,
+        "motion": false,
+        "sound_raw": 161,
+        "ir_obstacle": true,
+        "distance_cm": 31,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073754,
+        "temperature": 26.4,
+        "humidity": 70.6,
+        "air_quality_level": "good",
+        "aqi": 15,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 161,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073752,
+        "temperature": 26.4,
+        "humidity": 70.4,
+        "air_quality_level": "good",
+        "aqi": 14,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 162,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073751,
+        "temperature": 26.4,
+        "humidity": 70.4,
+        "air_quality_level": "good",
+        "aqi": 14,
+        "overcrowding_level": "high",
+        "overcrowding_percent": 51,
+        "motion": false,
+        "sound_raw": 162,
+        "ir_obstacle": true,
+        "distance_cm": 38,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073749,
+        "temperature": 26.3,
+        "humidity": 69,
+        "air_quality_level": "good",
+        "aqi": 12,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 162,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073748,
+        "temperature": 26.3,
+        "humidity": 69,
+        "air_quality_level": "good",
+        "aqi": 13,
+        "overcrowding_level": "high",
+        "overcrowding_percent": 51,
+        "motion": false,
+        "sound_raw": 161,
+        "ir_obstacle": true,
+        "distance_cm": 32,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073746,
+        "temperature": 26.3,
+        "humidity": 68.4,
+        "air_quality_level": "good",
+        "aqi": 10,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 160,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073744,
+        "temperature": 26.3,
+        "humidity": 68.4,
+        "air_quality_level": "good",
+        "aqi": 10,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 161,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073743,
+        "temperature": 26.3,
+        "humidity": 68.9,
+        "air_quality_level": "good",
+        "aqi": 10,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 161,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073741,
+        "temperature": 26.3,
+        "humidity": 68.9,
+        "air_quality_level": "good",
+        "aqi": 11,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 161,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073739,
+        "temperature": 26.3,
+        "humidity": 69.2,
+        "air_quality_level": "good",
+        "aqi": 11,
+        "overcrowding_level": "high",
+        "overcrowding_percent": 51,
+        "motion": false,
+        "sound_raw": 160,
+        "ir_obstacle": true,
+        "distance_cm": 36,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073738,
+        "temperature": 26.3,
+        "humidity": 69.2,
+        "air_quality_level": "good",
+        "aqi": 11,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 160,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073736,
+        "temperature": 26.3,
+        "humidity": 68.9,
+        "air_quality_level": "good",
+        "aqi": 11,
+        "overcrowding_level": "high",
+        "overcrowding_percent": 51,
+        "motion": false,
+        "sound_raw": 160,
+        "ir_obstacle": true,
+        "distance_cm": 37,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073735,
+        "temperature": 26.3,
+        "humidity": 68.9,
+        "air_quality_level": "good",
+        "aqi": 10,
+        "overcrowding_level": "high",
+        "overcrowding_percent": 51,
+        "motion": false,
+        "sound_raw": 159,
+        "ir_obstacle": true,
+        "distance_cm": 39,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073733,
+        "temperature": 26.3,
+        "humidity": 69.3,
+        "air_quality_level": "good",
+        "aqi": 10,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 158,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073731,
+        "temperature": 26.3,
+        "humidity": 69.3,
+        "air_quality_level": "good",
+        "aqi": 12,
+        "overcrowding_level": "high",
+        "overcrowding_percent": 51,
+        "motion": false,
+        "sound_raw": 160,
+        "ir_obstacle": true,
+        "distance_cm": 29,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073729,
+        "temperature": 26.3,
+        "humidity": 70.5,
+        "air_quality_level": "good",
+        "aqi": 13,
+        "overcrowding_level": "high",
+        "overcrowding_percent": 51,
+        "motion": false,
+        "sound_raw": 161,
+        "ir_obstacle": true,
+        "distance_cm": 30,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073728,
+        "temperature": 26.3,
+        "humidity": 70.5,
+        "air_quality_level": "good",
+        "aqi": 15,
+        "overcrowding_level": "high",
+        "overcrowding_percent": 51,
+        "motion": false,
+        "sound_raw": 161,
+        "ir_obstacle": true,
+        "distance_cm": 22,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073726,
+        "temperature": 26.3,
+        "humidity": 68,
+        "air_quality_level": "good",
+        "aqi": 13,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 161,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073721,
+        "temperature": 26.3,
+        "humidity": 68,
+        "air_quality_level": "good",
+        "aqi": 13,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 162,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073720,
+        "temperature": 26.3,
+        "humidity": 68,
+        "air_quality_level": "good",
+        "aqi": 13,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 162,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073718,
+        "temperature": 26.3,
+        "humidity": 68.1,
+        "air_quality_level": "good",
+        "aqi": 13,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 162,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073716,
+        "temperature": 26.3,
+        "humidity": 68.1,
+        "air_quality_level": "good",
+        "aqi": 13,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 162,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073714,
+        "temperature": 26.3,
+        "humidity": 68.2,
+        "air_quality_level": "good",
+        "aqi": 16,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 164,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073712,
+        "temperature": 26.3,
+        "humidity": 68.2,
+        "air_quality_level": "good",
+        "aqi": 18,
+        "overcrowding_level": "high",
+        "overcrowding_percent": 51,
+        "motion": false,
+        "sound_raw": 165,
+        "ir_obstacle": true,
+        "distance_cm": 36,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073711,
+        "temperature": 26.3,
+        "humidity": 68,
+        "air_quality_level": "good",
+        "aqi": 20,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 164,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073709,
+        "temperature": 26.3,
+        "humidity": 68,
+        "air_quality_level": "good",
+        "aqi": 20,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 164,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073707,
+        "temperature": 26.3,
+        "humidity": 68.1,
+        "air_quality_level": "good",
+        "aqi": 20,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 164,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073706,
+        "temperature": 26.3,
+        "humidity": 68.1,
+        "air_quality_level": "good",
+        "aqi": 21,
+        "overcrowding_level": "high",
+        "overcrowding_percent": 51,
+        "motion": false,
+        "sound_raw": 164,
+        "ir_obstacle": true,
+        "distance_cm": 37,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073704,
+        "temperature": 26.3,
+        "humidity": 67.9,
+        "air_quality_level": "good",
+        "aqi": 22,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 164,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073703,
+        "temperature": 26.3,
+        "humidity": 67.9,
+        "air_quality_level": "good",
+        "aqi": 23,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 165,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073701,
+        "temperature": 26.3,
+        "humidity": 67.9,
+        "air_quality_level": "good",
+        "aqi": 21,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 164,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073699,
+        "temperature": 26.3,
+        "humidity": 67.9,
+        "air_quality_level": "good",
+        "aqi": 22,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 164,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073697,
+        "temperature": 26.3,
+        "humidity": 67.9,
+        "air_quality_level": "good",
+        "aqi": 24,
+        "overcrowding_level": "high",
+        "overcrowding_percent": 51,
+        "motion": false,
+        "sound_raw": 163,
+        "ir_obstacle": true,
+        "distance_cm": 36,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073695,
+        "temperature": 26.3,
+        "humidity": 67.9,
+        "air_quality_level": "good",
+        "aqi": 24,
+        "overcrowding_level": "high",
+        "overcrowding_percent": 51,
+        "motion": false,
+        "sound_raw": 163,
+        "ir_obstacle": true,
+        "distance_cm": 33,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073694,
+        "temperature": 26.3,
+        "humidity": 67.9,
+        "air_quality_level": "good",
+        "aqi": 23,
+        "overcrowding_level": "high",
+        "overcrowding_percent": 51,
+        "motion": false,
+        "sound_raw": 163,
+        "ir_obstacle": true,
+        "distance_cm": 49,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073690,
+        "temperature": 26.3,
+        "humidity": 67.9,
+        "air_quality_level": "good",
+        "aqi": 22,
+        "overcrowding_level": "high",
+        "overcrowding_percent": 51,
+        "motion": false,
+        "sound_raw": 163,
+        "ir_obstacle": true,
+        "distance_cm": 23,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073688,
+        "temperature": 26.3,
+        "humidity": 67.9,
+        "air_quality_level": "good",
+        "aqi": 21,
+        "overcrowding_level": "high",
+        "overcrowding_percent": 51,
+        "motion": false,
+        "sound_raw": 162,
+        "ir_obstacle": true,
+        "distance_cm": 49,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073687,
+        "temperature": 26.3,
+        "humidity": 67.9,
+        "air_quality_level": "good",
+        "aqi": 21,
+        "overcrowding_level": "moderate",
+        "overcrowding_percent": 26,
+        "motion": false,
+        "sound_raw": 162,
+        "ir_obstacle": true,
+        "distance_cm": 400,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073685,
+        "temperature": 26.3,
+        "humidity": 68,
+        "air_quality_level": "good",
+        "aqi": 21,
+        "overcrowding_level": "high",
+        "overcrowding_percent": 51,
+        "motion": false,
+        "sound_raw": 163,
+        "ir_obstacle": true,
+        "distance_cm": 37,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073683,
+        "temperature": 26.3,
+        "humidity": 68,
+        "air_quality_level": "good",
+        "aqi": 21,
+        "overcrowding_level": "high",
+        "overcrowding_percent": 51,
+        "motion": false,
+        "sound_raw": 162,
+        "ir_obstacle": true,
+        "distance_cm": 47,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073681,
+        "temperature": 26.3,
+        "humidity": 68,
+        "air_quality_level": "good",
+        "aqi": 19,
+        "overcrowding_level": "high",
+        "overcrowding_percent": 51,
+        "motion": false,
+        "sound_raw": 163,
+        "ir_obstacle": true,
+        "distance_cm": 36,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073680,
+        "temperature": 26.3,
+        "humidity": 68,
+        "air_quality_level": "good",
+        "aqi": 19,
+        "overcrowding_level": "high",
+        "overcrowding_percent": 51,
+        "motion": false,
+        "sound_raw": 163,
+        "ir_obstacle": true,
+        "distance_cm": 49,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073678,
+        "temperature": 26.3,
+        "humidity": 68,
+        "air_quality_level": "good",
+        "aqi": 19,
+        "overcrowding_level": "high",
+        "overcrowding_percent": 51,
+        "motion": false,
+        "sound_raw": 163,
+        "ir_obstacle": true,
+        "distance_cm": 23,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073677,
+        "temperature": 26.3,
+        "humidity": 68,
+        "air_quality_level": "good",
+        "aqi": 17,
+        "overcrowding_level": "high",
+        "overcrowding_percent": 51,
+        "motion": false,
+        "sound_raw": 164,
+        "ir_obstacle": true,
+        "distance_cm": 32,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073675,
+        "temperature": 26.3,
+        "humidity": 68,
+        "air_quality_level": "good",
+        "aqi": 15,
+        "overcrowding_level": "high",
+        "overcrowding_percent": 51,
+        "motion": false,
+        "sound_raw": 164,
+        "ir_obstacle": true,
+        "distance_cm": 19,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073670,
+        "temperature": 26.3,
+        "humidity": 68,
+        "air_quality_level": "good",
+        "aqi": 16,
+        "overcrowding_level": "high",
+        "overcrowding_percent": 51,
+        "motion": false,
+        "sound_raw": 164,
+        "ir_obstacle": true,
+        "distance_cm": 33,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073668,
+        "temperature": 26.3,
+        "humidity": 68,
+        "air_quality_level": "good",
+        "aqi": 16,
+        "overcrowding_level": "high",
+        "overcrowding_percent": 51,
+        "motion": false,
+        "sound_raw": 164,
+        "ir_obstacle": true,
+        "distance_cm": 17,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073666,
+        "temperature": 26.3,
+        "humidity": 68,
+        "air_quality_level": "good",
+        "aqi": 16,
+        "overcrowding_level": "high",
+        "overcrowding_percent": 51,
+        "motion": false,
+        "sound_raw": 164,
+        "ir_obstacle": true,
+        "distance_cm": 49,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    },
+    {
+        "timestamp": 1771073665,
+        "temperature": 26.3,
+        "humidity": 68,
+        "air_quality_level": "good",
+        "aqi": 17,
+        "overcrowding_level": "high",
+        "overcrowding_percent": 51,
+        "motion": false,
+        "sound_raw": 163,
+        "ir_obstacle": true,
+        "distance_cm": 23,
+        "pollen": [
+            {
+                "name": "الأشجار",
+                "level": "medium",
+                "value": 7.2
+            },
+            {
+                "name": "الحشائش",
+                "level": "low",
+                "value": 3.1
+            },
+            {
+                "name": "الأعشاب الضارة",
+                "level": "high",
+                "value": 9.5
+            }
+        ],
+        "gases": {
+            "co": 2.3,
+            "co2": 580,
+            "alcohol": 0.8,
+            "benzene": 0.0062,
+            "nh4": 0.4,
+            "lpg": 1.2
+        }
+    }
+]
